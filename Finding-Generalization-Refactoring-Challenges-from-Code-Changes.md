@@ -1,9 +1,9 @@
 Welcome to the DesignEvolution wiki!
 
-### Goal
+## Goal
 코드 변경을 분석하여 리팩터링이 필요한 상속 관계를 찾음
 
-### Motivation
+## Motivation
 #### Generalization Refactoring
 Generalization 리팩토링은 클래스를 나누어 재사용될 수 있는 일반성을 가진 코드의 부모 클래스를 정의한다. 이를 통해, 프로그램의 재사용성, 확장성, 유연성을 위한 구조를 만든다. 하지만, 이러한 리팩토링이 적용되는 시점에는 이 후 개발 상에서 당시의 의도대로 효과를 보이는 지 알 수 없다.
 
@@ -12,6 +12,11 @@ Generalization 리팩토링은 클래스를 나누어 재사용될 수 있는 �
 본 논문에서는, 인터페이스 구조가 도입 당시에 기대했던, 변경 및 확장의 독립성 즉, 변경에 닫혀있고 확장에 열려 있는 구조인지를 코드 변경 관점에서 살펴본다. 기대에 부응하지 못하는 구조, 즉, 인터페이스 클래스와 구현 클래스가 매번 같이 변경되거나 클래스 확장 시 인터페이스 클래스가 변경되는 구조를 찾는 방법을 제시한다. 추가로, 이러한 구조를 개선하는 방법에 대해서도 논의한다.
 
 소프트웨어 구조가 변경에 대해 Resilent하기 위해서는, 현 설계 구조 자체의 문제를 파악/해결 하는 것이 중요하며, 더우기, 이전 변경 이력에 기반한 설계 구조의 유효성을 검사하고 개선하는 것이 중요하다. 전자는 현재 싯점의 설계 스냅샷에 대한 Bad Smells, Design Metrics 연구이며, 후자는 소프트웨어 변경 이력에 기반한 설계 결정 유효성에 대한 연구이다.
+
+#### Change Log 분석
+Commits는 시간 순서에 따라 배치되며, Commit은 공통으로 변경되는 파일을 가진다. 각 파일의 변경은 Addition, Modification, Deletion, Rename으로 분류할 수 있고, 각 파일의 변경량은 추가/삭제된 라인 수로 계산된다.
+
+
 
 #### OCP, Open/Closed Principle
 http://en.wikipedia.org/wiki/Open/closed_principle
