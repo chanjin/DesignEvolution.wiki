@@ -19,7 +19,8 @@ http://en.wikipedia.org/wiki/Open/closed_principle
 #### 새로운 Implementation 클래스의 추가는 독립적이어야 함
 
 
-Novice developers tend toward brittle designs, and inter- mediates tend toward overly fancy and flexible generalized ones (in ways that never get used). Experts choose with insight-perhaps choosing a simple and brittle design whose cost of change is balanced against its likelihood. The journey is analogous to the well-known stanza from the Diamond Sutra:
+Novice developers tend toward brittle designs, and intermediates tend toward overly fancy and flexible generalized ones (in ways that never get used). Experts choose with insight-perhaps choosing a simple and brittle design whose cost of change is balanced against its likelihood. The journey is analogous to the well-known stanza from the Diamond Sutra:
+
 Before practicing Zen, mountains were mountains and rivers were rivers.
 While practicing Zen, mountains are no longer mountains and rivers are no longer rivers.
 After realization, mountains are mountains and rivers are rivers again.
