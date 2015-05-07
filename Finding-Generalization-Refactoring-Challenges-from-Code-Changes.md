@@ -15,7 +15,7 @@ Generalization 리팩토링은 클래스를 나누어 재사용될 수 있는 �
 
 #### Change Log 분석
 Commits는 시간 순서에 따라 배치되며, Commit은 공통으로 변경되는 파일을 가진다. 각 파일의 변경은 Addition, Modification, Deletion, Rename으로 분류할 수 있고, 각 파일의 변경량은 추가/삭제된 라인 수로 계산된다.
-
+//분류는 가능하지만, 그것을 정확히 detection 하는 것은 생각보다 쉽지 않습니다. 특히 Rename의 경우는 자동화해서 확신하기가 어려운 문제인 듯 합니다. 구체적으로 이 정보로 어떻게 접근할지(approach)를 고민해야할 것 같습니다.
 
 
 #### OCP, Open/Closed Principle
