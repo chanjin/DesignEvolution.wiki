@@ -34,11 +34,9 @@ Parnas는 설계를 할 때 변경되지 않을 부분을 인터페이스로 하
 
 Novice developers tend toward brittle designs, and intermediates tend toward overly fancy and flexible generalized ones (in ways that never get used). Experts choose with insight-perhaps choosing a simple and brittle design whose cost of change is balanced against its likelihood. The journey is analogous to the well-known stanza from the Diamond Sutra:
 
-Before practicing Zen, mountains were mountains and rivers were rivers.
-
-While practicing Zen, mountains are no longer mountains and rivers are no longer rivers.
-
-After realization, mountains are mountains and rivers are rivers again.
+> Before practicing Zen, mountains were mountains and rivers were rivers.
+> While practicing Zen, mountains are no longer mountains and rivers are no longer rivers.
+> After realization, mountains are mountains and rivers are rivers again.
 
 #### 어떻게 확인할 것인가?
 ###### 설계 정보의 추출 (r1 revision에서)
