@@ -26,12 +26,11 @@ http://en.wikipedia.org/wiki/Open/closed_principle
 - OCP is essentially equivalent to the Protected Variation pattern: Identify points of predicted variation and create a stable interface around them. Alistair Cockburn did not know of OCP when he first wrote about PV (see “Prioritizing Forces in Software Design,” Patterns Languages of Program Design, vol. 2, Addison-Wesley, 1996).
 - OCP is what David Parnas really meant by information hiding (see “On the Criteria to Be Used in Decomposing Systems into Modules” Comm. ACM, vol. 12, no. 2, Dec. 1972)
 
-#### Interface 클래스는 Stable해야 함
-
-#### Implementation 클래스의 변경은 독립적이어야 함
-
-#### 새로운 Implementation 클래스의 추가는 독립적이어야 함
-
+#### 설계 결정을 통해 OCP 혹은 Protected Variations, Information Hiding에서의 원칙이 만족되려면,
+Parnas는 설계를 할 때 변경되지 않을 부분을 인터페이스로 하고, 현재 구현이 어렵거나 향 후 변경이 많은 부분을 감추어야 한다고 주장했음
+- Interface 클래스는 Stable해야 함
+- Implementation 클래스의 변경은 독립적이어야 함
+- 새로운 Implementation 클래스의 추가는 독립적이어야 함
 
 Novice developers tend toward brittle designs, and intermediates tend toward overly fancy and flexible generalized ones (in ways that never get used). Experts choose with insight-perhaps choosing a simple and brittle design whose cost of change is balanced against its likelihood. The journey is analogous to the well-known stanza from the Diamond Sutra:
 
@@ -40,3 +39,13 @@ Before practicing Zen, mountains were mountains and rivers were rivers.
 While practicing Zen, mountains are no longer mountains and rivers are no longer rivers.
 
 After realization, mountains are mountains and rivers are rivers again.
+
+#### 어떻게 확인할 것인가?
+###### 설계 정보의 추출 (r1 revision에서)
+- git clone r1 & Parsing sources
+
+###### 이 후 변경 로그를 검사 (r1 이 후 현재 r2 revision까지의 파일 변경정보를 추출)
+- git log r2 & git log r1을 각각 실행하고 그 차이를 구함
+
+###### r1의 설계 정보로부터 인터페이스 클래스와 구현 클래스를 분류하고, 각각 변경량을 조사
+- 각 클래스의 파일 매핑 테이블을 만들고, 인터페이스/구현 클래스의 변경량을 조사 (Nested class 처리)
